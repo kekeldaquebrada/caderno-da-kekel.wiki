@@ -20,3 +20,8 @@ Para entrar no prompt do python digite python:
 Para sair do prompt do python digite:
 
 `exit()`
+
+Para mostrar um bloco de codigo o python utliza a identaçao em outas linguagens eles utilizam {} ja no python utilizasse o TAB
+ex:
+if 5>2:
+    print("cinco é maior que cinco")
