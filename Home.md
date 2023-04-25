@@ -41,4 +41,5 @@ https://github.com/kekeldaquebrada/caderno-da-kekel/blob/main/winxclub/multiplic
 2.2 - Faça um programa que pergunte ao usuário sua idade, o programa responda se ele é de maior ou menor de idade
 
 resposta:
+https://github.com/kekeldaquebrada/caderno-da-kekel/blob/main/idade.py
 
