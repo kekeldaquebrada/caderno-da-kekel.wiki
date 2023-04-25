@@ -25,3 +25,5 @@ Para mostrar um bloco de codigo o python utliza a identaçao em outas linguagens
 ex:
 if 5>2:
     print("cinco é maior que cinco")
+1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
+ Resposta:
