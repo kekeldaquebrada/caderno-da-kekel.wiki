@@ -38,3 +38,7 @@ https://github.com/kekeldaquebrada/caderno-da-kekel/blob/main/winxclub/multiplic
 `resultado=x*y`
 `print(resultado)`
 
+2.2 - Faça um programa que pergunte ao usuário sua idade, o programa responda se ele é de maior ou menor de idade
+
+resposta:
+
