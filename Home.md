@@ -43,3 +43,12 @@ https://github.com/kekeldaquebrada/caderno-da-kekel/blob/main/winxclub/multiplic
 resposta:
 https://github.com/kekeldaquebrada/caderno-da-kekel/blob/main/idade.py
 
+`print("Qual sua idade?")`
+`idade=input() `
+`x=int(idade)`
+`if x >=18:`
+    `print("Voce é maior de idade")`
+`if x <18:  `
+    `print("Voce é menor de idade")  `
+
+
