@@ -27,3 +27,12 @@ if 5>2:
     print("cinco é maior que cinco")
 1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
  Resposta:
+https://github.com/kekeldaquebrada/caderno-da-kekel/blob/main/winxclub/multiplicador.py
+
+`num1=input("digite um numero:")`
+`num2=input("digite outro numero:")`
+`x=int(num1)`
+`y=int(num2)`
+`resultado=x*y`
+`print(resultado)`
+
