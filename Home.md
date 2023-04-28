@@ -68,13 +68,15 @@ R:` define e = Character("Natally")`
 
 3.4 - Como exibir a fala do personagem?
 
-R: `e "Você acabou de criar um jogo RENPY"`
+R: `Label start`
+ `e "Você acabou de criar um jogo RENPY"`
 
 ## 4 - Menu interativo RENPY
 
 4.1 - Como Criar um menu interativo na Engine RENPY?
 
-R:`menu:`
+R:Primeiro temos que decidir a pergunta a ser feita, depois disso determinar as respostas, uma para sim e outra para não, após isso colocar aas ações a serem feitas depois da decisão tomada. A seguir um exemplo do codigo. 
+`menu:`
 
     `"Não vou matar aula.":`
         `jump aula1`
