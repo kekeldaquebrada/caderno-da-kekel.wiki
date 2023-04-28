@@ -70,4 +70,33 @@ R:` define e = Character("Natally")`
 
 R: `e "Você acabou de criar um jogo RENPY"`
 
+## 4 - Menu interativo RENPY
+
+4.1 - Como Criar um menu interativo na Engine RENPY?
+
+R:`menu:`
+
+    `"Não vou matar aula.":`
+        `jump aula1`
+
+    `"Sim,vamos vai ser legal.":`
+        `jump aula2`
+
+   
+`label aula1:`
+
+    `b "Eu não faço essse tipo de coisa."`
+
+    `jump marry`
+
+`label aula2:`
+
+    `b "Para onde iremos ir? O que vamos fazer?."`
+
+    `jump marry`
+
+`label marry:`
+
+    `b "De qualquer modo é melhor ir para a aula"`
+
 
